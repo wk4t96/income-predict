@@ -1,3 +1,4 @@
+# 安裝所需的環境：pip install -r requirements.txt
 pandas
 numpy
 seaborn
