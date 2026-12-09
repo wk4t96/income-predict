@@ -1,0 +1,8 @@
+pandas
+numpy
+seaborn
+joblib
+google-cloud-bigquery
+scikit-learn
+db-dtypes
+pyarrow
